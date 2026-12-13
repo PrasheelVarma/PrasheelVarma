@@ -17,31 +17,31 @@ text {
 <rect width="100%" height="100%" fill="#121212" rx="15"/>
 
 <g style="transform-origin:450px 250px;">
-  <circle cx="450" cy="250" r="50.75"
+  <circle cx="450" cy="250" r="50.6"
           fill="#FFB000"
           opacity="0.9">
     <animate attributeName="r"
-             values="47.75;55.75;47.75"
+             values="47.6;55.6;47.6"
              dur="4s"
              repeatCount="indefinite"/>
   </circle>
-  <circle cx="450" cy="250" r="65.75" fill="#FF7139" opacity="0.15" />
+  <circle cx="450" cy="250" r="65.6" fill="#FF7139" opacity="0.15" />
 </g>
 <circle cx="450" cy="250" r="85" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.5"/>
   <g style="transform-origin:450px 250px;
-            transform: rotate(8.565452818005488deg);
+            transform: rotate(324.3698529822983deg);
             animation: rotate 50s linear infinite;">
     <circle cx="535"
             cy="250"
-            r="5.529411764705882"
-            fill="hsl(29.558823529411764, 100%, 60%)"
+            r="1.5"
+            fill="#333333"
             opacity="0.9">
-      <title>Week 1: 15 commits</title> 
+      <title>Week 1: 0 commits</title> 
     </circle>
   </g>
 
   <g style="transform-origin:450px 250px;
-            transform: rotate(208.81725317130685deg);
+            transform: rotate(31.42802184844239deg);
             animation: rotate 51.5s linear infinite;">
     <circle cx="538.5"
             cy="250"
@@ -53,139 +53,139 @@ text {
   </g>
 
   <g style="transform-origin:450px 250px;
-            transform: rotate(141.44442407163797deg);
+            transform: rotate(26.17002945052456deg);
             animation: rotate 53s linear infinite;">
     <circle cx="542"
-            cy="250"
-            r="1.5"
-            fill="#333333"
-            opacity="0.9">
-      <title>Week 3: 0 commits</title> 
-    </circle>
-  </g>
-
-  <g style="transform-origin:450px 250px;
-            transform: rotate(137.17905097930537deg);
-            animation: rotate 54.5s linear infinite;">
-    <circle cx="545.5"
             cy="250"
             r="2.4705882352941178"
             fill="hsl(42.94117647058823, 100%, 60%)"
             opacity="0.9">
-      <title>Week 4: 2 commits</title> 
+      <title>Week 3: 2 commits</title> 
     </circle>
   </g>
-<circle cx="450" cy="250" r="99" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.5"/>
+
   <g style="transform-origin:450px 250px;
-            transform: rotate(5.184518031967631deg);
-            animation: rotate 56s linear infinite;">
-    <circle cx="549"
+            transform: rotate(281.73338981637124deg);
+            animation: rotate 54.5s linear infinite;">
+    <circle cx="545.5"
             cy="250"
             r="3.8823529411764706"
             fill="hsl(36.76470588235294, 100%, 60%)"
             opacity="0.9">
-      <title>Week 5: 8 commits</title> 
+      <title>Week 4: 8 commits</title> 
     </circle>
   </g>
-
+<circle cx="450" cy="250" r="99" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.5"/>
   <g style="transform-origin:450px 250px;
-            transform: rotate(160.05750036868756deg);
-            animation: rotate 57.5s linear infinite;">
-    <circle cx="552.5"
+            transform: rotate(96.6703156035384deg);
+            animation: rotate 56s linear infinite;">
+    <circle cx="549"
             cy="250"
             r="4.588235294117647"
             fill="hsl(33.67647058823529, 100%, 60%)"
             opacity="0.9">
-      <title>Week 6: 11 commits</title> 
+      <title>Week 5: 11 commits</title> 
     </circle>
   </g>
 
   <g style="transform-origin:450px 250px;
-            transform: rotate(241.03046241872178deg);
-            animation: rotate 59s linear infinite;">
-    <circle cx="556"
+            transform: rotate(234.10569904510655deg);
+            animation: rotate 57.5s linear infinite;">
+    <circle cx="552.5"
             cy="250"
             r="6.705882352941177"
             fill="hsl(24.41176470588235, 100%, 60%)"
             opacity="0.9">
-      <title>Week 7: 20 commits</title> 
+      <title>Week 6: 20 commits</title> 
     </circle>
   </g>
 
   <g style="transform-origin:450px 250px;
-            transform: rotate(169.48435164542974deg);
-            animation: rotate 60.5s linear infinite;">
-    <circle cx="559.5"
+            transform: rotate(209.4308049880371deg);
+            animation: rotate 59s linear infinite;">
+    <circle cx="556"
             cy="250"
             r="5.294117647058823"
             fill="hsl(30.58823529411765, 100%, 60%)"
             opacity="0.9">
-      <title>Week 8: 14 commits</title> 
+      <title>Week 7: 14 commits</title> 
     </circle>
   </g>
-<circle cx="450" cy="250" r="113" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.5"/>
+
   <g style="transform-origin:450px 250px;
-            transform: rotate(22.562474667765102deg);
-            animation: rotate 62s linear infinite;">
-    <circle cx="563"
+            transform: rotate(117.07286090534738deg);
+            animation: rotate 60.5s linear infinite;">
+    <circle cx="559.5"
             cy="250"
             r="3.4117647058823533"
             fill="hsl(38.8235294117647, 100%, 60%)"
             opacity="0.9">
-      <title>Week 9: 6 commits</title> 
+      <title>Week 8: 6 commits</title> 
     </circle>
   </g>
-
+<circle cx="450" cy="250" r="113" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.5"/>
   <g style="transform-origin:450px 250px;
-            transform: rotate(119.98032653407242deg);
-            animation: rotate 63.5s linear infinite;">
-    <circle cx="566.5"
+            transform: rotate(22.27897666957808deg);
+            animation: rotate 62s linear infinite;">
+    <circle cx="563"
             cy="250"
             r="7.411764705882353"
             fill="hsl(21.323529411764703, 100%, 60%)"
             opacity="0.9">
-      <title>Week 10: 23 commits</title> 
+      <title>Week 9: 23 commits</title> 
     </circle>
   </g>
 
   <g style="transform-origin:450px 250px;
-            transform: rotate(133.55272756335606deg);
-            animation: rotate 65s linear infinite;">
-    <circle cx="570"
+            transform: rotate(68.68499663201924deg);
+            animation: rotate 63.5s linear infinite;">
+    <circle cx="566.5"
             cy="250"
             r="7.176470588235294"
             fill="hsl(22.352941176470587, 100%, 60%)"
             opacity="0.9">
-      <title>Week 11: 22 commits</title> 
+      <title>Week 10: 22 commits</title> 
     </circle>
   </g>
 
   <g style="transform-origin:450px 250px;
-            transform: rotate(167.83570953578388deg);
-            animation: rotate 66.5s linear infinite;">
-    <circle cx="573.5"
+            transform: rotate(182.32020713084793deg);
+            animation: rotate 65s linear infinite;">
+    <circle cx="570"
             cy="250"
             r="4.352941176470589"
             fill="hsl(34.705882352941174, 100%, 60%)"
             opacity="0.9">
-      <title>Week 12: 10 commits</title> 
-    </circle>
-  </g>
-<circle cx="450" cy="250" r="127" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.5"/>
-  <g style="transform-origin:450px 250px;
-            transform: rotate(261.5766868134779deg);
-            animation: rotate 68s linear infinite;">
-    <circle cx="577"
-            cy="250"
-            r="6.235294117647059"
-            fill="hsl(26.470588235294116, 100%, 60%)"
-            opacity="0.9">
-      <title>Week 13: 18 commits</title> 
+      <title>Week 11: 10 commits</title> 
     </circle>
   </g>
 
   <g style="transform-origin:450px 250px;
-            transform: rotate(241.4162522309238deg);
+            transform: rotate(238.81608422320292deg);
+            animation: rotate 66.5s linear infinite;">
+    <circle cx="573.5"
+            cy="250"
+            r="6.235294117647059"
+            fill="hsl(26.470588235294116, 100%, 60%)"
+            opacity="0.9">
+      <title>Week 12: 18 commits</title> 
+    </circle>
+  </g>
+<circle cx="450" cy="250" r="127" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.5"/>
+  <g style="transform-origin:450px 250px;
+            transform: rotate(7.211201638141063deg);
+            animation: rotate 68s linear infinite;">
+    <circle cx="577"
+            cy="250"
+            r="2.9411764705882355"
+            fill="hsl(40.88235294117647, 100%, 60%)"
+            opacity="0.9">
+      <title>Week 13: 4 commits</title> 
+    </circle>
+  </g>
+
+  <g style="transform-origin:450px 250px;
+            transform: rotate(329.08229586562794deg);
             animation: rotate 69.5s linear infinite;">
     <circle cx="580.5"
             cy="250"
@@ -197,211 +197,211 @@ text {
   </g>
 
   <g style="transform-origin:450px 250px;
-            transform: rotate(330.29258174774094deg);
+            transform: rotate(267.39887165255044deg);
             animation: rotate 71s linear infinite;">
     <circle cx="584"
-            cy="250"
-            r="2.9411764705882355"
-            fill="hsl(40.88235294117647, 100%, 60%)"
-            opacity="0.9">
-      <title>Week 15: 4 commits</title> 
-    </circle>
-  </g>
-
-  <g style="transform-origin:450px 250px;
-            transform: rotate(346.7762254041797deg);
-            animation: rotate 72.5s linear infinite;">
-    <circle cx="587.5"
             cy="250"
             r="4.352941176470589"
             fill="hsl(34.705882352941174, 100%, 60%)"
             opacity="0.9">
-      <title>Week 16: 10 commits</title> 
+      <title>Week 15: 10 commits</title> 
+    </circle>
+  </g>
+
+  <g style="transform-origin:450px 250px;
+            transform: rotate(11.15796063347096deg);
+            animation: rotate 72.5s linear infinite;">
+    <circle cx="587.5"
+            cy="250"
+            r="2.9411764705882355"
+            fill="hsl(40.88235294117647, 100%, 60%)"
+            opacity="0.9">
+      <title>Week 16: 4 commits</title> 
     </circle>
   </g>
 <circle cx="450" cy="250" r="141" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.5"/>
   <g style="transform-origin:450px 250px;
-            transform: rotate(118.97872715703402deg);
+            transform: rotate(196.13424674041724deg);
             animation: rotate 74s linear infinite;">
     <circle cx="591"
-            cy="250"
-            r="2.9411764705882355"
-            fill="hsl(40.88235294117647, 100%, 60%)"
-            opacity="0.9">
-      <title>Week 17: 4 commits</title> 
-    </circle>
-  </g>
-
-  <g style="transform-origin:450px 250px;
-            transform: rotate(110.55670413269829deg);
-            animation: rotate 75.5s linear infinite;">
-    <circle cx="594.5"
             cy="250"
             r="3.6470588235294117"
             fill="hsl(37.794117647058826, 100%, 60%)"
             opacity="0.9">
-      <title>Week 18: 7 commits</title> 
+      <title>Week 17: 7 commits</title> 
     </circle>
   </g>
 
   <g style="transform-origin:450px 250px;
-            transform: rotate(57.1248806904515deg);
-            animation: rotate 77s linear infinite;">
-    <circle cx="598"
+            transform: rotate(280.7149869819767deg);
+            animation: rotate 75.5s linear infinite;">
+    <circle cx="594.5"
             cy="250"
             r="1.5"
             fill="#333333"
             opacity="0.9">
-      <title>Week 19: 0 commits</title> 
+      <title>Week 18: 0 commits</title> 
     </circle>
   </g>
 
   <g style="transform-origin:450px 250px;
-            transform: rotate(63.6904604294077deg);
-            animation: rotate 78.5s linear infinite;">
-    <circle cx="601.5"
+            transform: rotate(284.08788558060775deg);
+            animation: rotate 77s linear infinite;">
+    <circle cx="598"
             cy="250"
             r="6"
             fill="hsl(27.5, 100%, 60%)"
             opacity="0.9">
-      <title>Week 20: 17 commits</title> 
+      <title>Week 19: 17 commits</title> 
     </circle>
   </g>
-<circle cx="450" cy="250" r="155" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.5"/>
+
   <g style="transform-origin:450px 250px;
-            transform: rotate(233.796471361378deg);
-            animation: rotate 80s linear infinite;">
-    <circle cx="605"
+            transform: rotate(7.44341044405898deg);
+            animation: rotate 78.5s linear infinite;">
+    <circle cx="601.5"
             cy="250"
             r="3.1764705882352944"
             fill="hsl(39.85294117647059, 100%, 60%)"
             opacity="0.9">
-      <title>Week 21: 5 commits</title> 
+      <title>Week 20: 5 commits</title> 
     </circle>
   </g>
-
+<circle cx="450" cy="250" r="155" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.5"/>
   <g style="transform-origin:450px 250px;
-            transform: rotate(57.48882180560968deg);
-            animation: rotate 81.5s linear infinite;">
-    <circle cx="608.5"
+            transform: rotate(65.16509968562252deg);
+            animation: rotate 80s linear infinite;">
+    <circle cx="605"
             cy="250"
             r="6.9411764705882355"
             fill="hsl(23.38235294117647, 100%, 60%)"
             opacity="0.9">
-      <title>Week 22: 21 commits</title> 
+      <title>Week 21: 21 commits</title> 
     </circle>
   </g>
 
   <g style="transform-origin:450px 250px;
-            transform: rotate(23.943226874626866deg);
-            animation: rotate 83s linear infinite;">
-    <circle cx="612"
+            transform: rotate(276.6120072663983deg);
+            animation: rotate 81.5s linear infinite;">
+    <circle cx="608.5"
             cy="250"
             r="5.764705882352941"
             fill="hsl(28.529411764705884, 100%, 60%)"
             opacity="0.9">
-      <title>Week 23: 16 commits</title> 
+      <title>Week 22: 16 commits</title> 
     </circle>
   </g>
 
   <g style="transform-origin:450px 250px;
-            transform: rotate(195.97861425220435deg);
-            animation: rotate 84.5s linear infinite;">
-    <circle cx="615.5"
+            transform: rotate(81.62180111619668deg);
+            animation: rotate 83s linear infinite;">
+    <circle cx="612"
             cy="250"
             r="2.7058823529411766"
             fill="hsl(41.911764705882355, 100%, 60%)"
             opacity="0.9">
-      <title>Week 24: 3 commits</title> 
+      <title>Week 23: 3 commits</title> 
+    </circle>
+  </g>
+
+  <g style="transform-origin:450px 250px;
+            transform: rotate(348.91016117804446deg);
+            animation: rotate 84.5s linear infinite;">
+    <circle cx="615.5"
+            cy="250"
+            r="1.5"
+            fill="#333333"
+            opacity="0.9">
+      <title>Week 24: 0 commits</title> 
     </circle>
   </g>
 <circle cx="450" cy="250" r="169" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.5"/>
   <g style="transform-origin:450px 250px;
-            transform: rotate(133.46731145471597deg);
+            transform: rotate(285.78636800177856deg);
             animation: rotate 86s linear infinite;">
     <circle cx="619"
-            cy="250"
-            r="1.5"
-            fill="#333333"
-            opacity="0.9">
-      <title>Week 25: 0 commits</title> 
-    </circle>
-  </g>
-
-  <g style="transform-origin:450px 250px;
-            transform: rotate(303.3666804900148deg);
-            animation: rotate 87.5s linear infinite;">
-    <circle cx="622.5"
             cy="250"
             r="2.4705882352941178"
             fill="hsl(42.94117647058823, 100%, 60%)"
             opacity="0.9">
-      <title>Week 26: 2 commits</title> 
+      <title>Week 25: 2 commits</title> 
     </circle>
   </g>
 
   <g style="transform-origin:450px 250px;
-            transform: rotate(281.2040079348946deg);
-            animation: rotate 89s linear infinite;">
-    <circle cx="626"
+            transform: rotate(334.4984952876314deg);
+            animation: rotate 87.5s linear infinite;">
+    <circle cx="622.5"
             cy="250"
             r="3.4117647058823533"
             fill="hsl(38.8235294117647, 100%, 60%)"
             opacity="0.9">
-      <title>Week 27: 6 commits</title> 
+      <title>Week 26: 6 commits</title> 
     </circle>
   </g>
 
   <g style="transform-origin:450px 250px;
-            transform: rotate(98.87610923648285deg);
-            animation: rotate 90.5s linear infinite;">
-    <circle cx="629.5"
+            transform: rotate(254.02573176697325deg);
+            animation: rotate 89s linear infinite;">
+    <circle cx="626"
             cy="250"
             r="1.5"
             fill="#333333"
             opacity="0.9">
-      <title>Week 28: 0 commits</title> 
+      <title>Week 27: 0 commits</title> 
     </circle>
   </g>
-<circle cx="450" cy="250" r="183" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.5"/>
+
   <g style="transform-origin:450px 250px;
-            transform: rotate(81.99550441803007deg);
-            animation: rotate 92s linear infinite;">
-    <circle cx="633"
+            transform: rotate(90.12849280045656deg);
+            animation: rotate 90.5s linear infinite;">
+    <circle cx="629.5"
             cy="250"
             r="2.9411764705882355"
             fill="hsl(40.88235294117647, 100%, 60%)"
             opacity="0.9">
-      <title>Week 29: 4 commits</title> 
+      <title>Week 28: 4 commits</title> 
     </circle>
   </g>
-
+<circle cx="450" cy="250" r="183" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.5"/>
   <g style="transform-origin:450px 250px;
-            transform: rotate(282.88407501609595deg);
-            animation: rotate 93.5s linear infinite;">
-    <circle cx="636.5"
+            transform: rotate(136.47948867694308deg);
+            animation: rotate 92s linear infinite;">
+    <circle cx="633"
             cy="250"
             r="2.4705882352941178"
             fill="hsl(42.94117647058823, 100%, 60%)"
             opacity="0.9">
-      <title>Week 30: 2 commits</title> 
+      <title>Week 29: 2 commits</title> 
     </circle>
   </g>
 
   <g style="transform-origin:450px 250px;
-            transform: rotate(250.79857012701945deg);
-            animation: rotate 95s linear infinite;">
-    <circle cx="640"
+            transform: rotate(18.260572498478584deg);
+            animation: rotate 93.5s linear infinite;">
+    <circle cx="636.5"
             cy="250"
             r="6.470588235294118"
             fill="hsl(25.441176470588236, 100%, 60%)"
             opacity="0.9">
-      <title>Week 31: 19 commits</title> 
+      <title>Week 30: 19 commits</title> 
     </circle>
   </g>
 
   <g style="transform-origin:450px 250px;
-            transform: rotate(305.24575571391694deg);
+            transform: rotate(303.9015216614012deg);
+            animation: rotate 95s linear infinite;">
+    <circle cx="640"
+            cy="250"
+            r="7.176470588235294"
+            fill="hsl(22.352941176470587, 100%, 60%)"
+            opacity="0.9">
+      <title>Week 31: 22 commits</title> 
+    </circle>
+  </g>
+
+  <g style="transform-origin:450px 250px;
+            transform: rotate(40.2194788390079deg);
             animation: rotate 96.5s linear infinite;">
     <circle cx="643.5"
             cy="250"
@@ -413,175 +413,175 @@ text {
   </g>
 <circle cx="450" cy="250" r="197" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.5"/>
   <g style="transform-origin:450px 250px;
-            transform: rotate(170.39250205234677deg);
+            transform: rotate(186.76565771436685deg);
             animation: rotate 98s linear infinite;">
     <circle cx="647"
-            cy="250"
-            r="7.176470588235294"
-            fill="hsl(22.352941176470587, 100%, 60%)"
-            opacity="0.9">
-      <title>Week 33: 22 commits</title> 
-    </circle>
-  </g>
-
-  <g style="transform-origin:450px 250px;
-            transform: rotate(337.0170011402967deg);
-            animation: rotate 99.5s linear infinite;">
-    <circle cx="650.5"
             cy="250"
             r="10"
             fill="hsl(10, 100%, 60%)"
             opacity="0.9">
-      <title>Week 34: 34 commits</title> 
+      <title>Week 33: 34 commits</title> 
     </circle>
   </g>
 
   <g style="transform-origin:450px 250px;
-            transform: rotate(243.55390118979108deg);
-            animation: rotate 101s linear infinite;">
-    <circle cx="654"
+            transform: rotate(133.16359993353362deg);
+            animation: rotate 99.5s linear infinite;">
+    <circle cx="650.5"
             cy="250"
             r="7.176470588235294"
             fill="hsl(22.352941176470587, 100%, 60%)"
             opacity="0.9">
-      <title>Week 35: 22 commits</title> 
+      <title>Week 34: 22 commits</title> 
     </circle>
   </g>
 
   <g style="transform-origin:450px 250px;
-            transform: rotate(179.94756774853767deg);
-            animation: rotate 102.5s linear infinite;">
-    <circle cx="657.5"
+            transform: rotate(87.08758898438792deg);
+            animation: rotate 101s linear infinite;">
+    <circle cx="654"
             cy="250"
             r="8.352941176470587"
             fill="hsl(17.205882352941178, 100%, 60%)"
             opacity="0.9">
-      <title>Week 36: 27 commits</title> 
+      <title>Week 35: 27 commits</title> 
+    </circle>
+  </g>
+
+  <g style="transform-origin:450px 250px;
+            transform: rotate(233.93110240243678deg);
+            animation: rotate 102.5s linear infinite;">
+    <circle cx="657.5"
+            cy="250"
+            r="6.705882352941177"
+            fill="hsl(24.41176470588235, 100%, 60%)"
+            opacity="0.9">
+      <title>Week 36: 20 commits</title> 
     </circle>
   </g>
 <circle cx="450" cy="250" r="211" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.5"/>
   <g style="transform-origin:450px 250px;
-            transform: rotate(88.99307418669306deg);
+            transform: rotate(330.71557502018146deg);
             animation: rotate 104s linear infinite;">
     <circle cx="661"
-            cy="250"
-            r="6.705882352941177"
-            fill="hsl(24.41176470588235, 100%, 60%)"
-            opacity="0.9">
-      <title>Week 37: 20 commits</title> 
-    </circle>
-  </g>
-
-  <g style="transform-origin:450px 250px;
-            transform: rotate(53.88048943832785deg);
-            animation: rotate 105.5s linear infinite;">
-    <circle cx="664.5"
             cy="250"
             r="6.235294117647059"
             fill="hsl(26.470588235294116, 100%, 60%)"
             opacity="0.9">
-      <title>Week 38: 18 commits</title> 
+      <title>Week 37: 18 commits</title> 
     </circle>
   </g>
 
   <g style="transform-origin:450px 250px;
-            transform: rotate(84.69854500573962deg);
-            animation: rotate 107s linear infinite;">
-    <circle cx="668"
+            transform: rotate(234.53115122874067deg);
+            animation: rotate 105.5s linear infinite;">
+    <circle cx="664.5"
             cy="250"
             r="6.705882352941177"
             fill="hsl(24.41176470588235, 100%, 60%)"
             opacity="0.9">
-      <title>Week 39: 20 commits</title> 
+      <title>Week 38: 20 commits</title> 
     </circle>
   </g>
 
   <g style="transform-origin:450px 250px;
-            transform: rotate(141.70309759898123deg);
-            animation: rotate 108.5s linear infinite;">
-    <circle cx="671.5"
+            transform: rotate(69.16693871680864deg);
+            animation: rotate 107s linear infinite;">
+    <circle cx="668"
             cy="250"
             r="5.0588235294117645"
             fill="hsl(31.61764705882353, 100%, 60%)"
             opacity="0.9">
-      <title>Week 40: 13 commits</title> 
+      <title>Week 39: 13 commits</title> 
+    </circle>
+  </g>
+
+  <g style="transform-origin:450px 250px;
+            transform: rotate(341.34308606279455deg);
+            animation: rotate 108.5s linear infinite;">
+    <circle cx="671.5"
+            cy="250"
+            r="5.529411764705882"
+            fill="hsl(29.558823529411764, 100%, 60%)"
+            opacity="0.9">
+      <title>Week 40: 15 commits</title> 
     </circle>
   </g>
 <circle cx="450" cy="250" r="225" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.5"/>
   <g style="transform-origin:450px 250px;
-            transform: rotate(178.54581993715422deg);
+            transform: rotate(296.10532092249196deg);
             animation: rotate 110s linear infinite;">
     <circle cx="675"
-            cy="250"
-            r="5.529411764705882"
-            fill="hsl(29.558823529411764, 100%, 60%)"
-            opacity="0.9">
-      <title>Week 41: 15 commits</title> 
-    </circle>
-  </g>
-
-  <g style="transform-origin:450px 250px;
-            transform: rotate(232.4779020707129deg);
-            animation: rotate 111.5s linear infinite;">
-    <circle cx="678.5"
             cy="250"
             r="3.8823529411764706"
             fill="hsl(36.76470588235294, 100%, 60%)"
             opacity="0.9">
-      <title>Week 42: 8 commits</title> 
+      <title>Week 41: 8 commits</title> 
     </circle>
   </g>
 
   <g style="transform-origin:450px 250px;
-            transform: rotate(163.56976121046958deg);
-            animation: rotate 113s linear infinite;">
-    <circle cx="682"
+            transform: rotate(280.90002133104264deg);
+            animation: rotate 111.5s linear infinite;">
+    <circle cx="678.5"
             cy="250"
             r="5.529411764705882"
             fill="hsl(29.558823529411764, 100%, 60%)"
             opacity="0.9">
-      <title>Week 43: 15 commits</title> 
+      <title>Week 42: 15 commits</title> 
     </circle>
   </g>
 
   <g style="transform-origin:450px 250px;
-            transform: rotate(291.59886868985507deg);
-            animation: rotate 114.5s linear infinite;">
-    <circle cx="685.5"
+            transform: rotate(281.117126503277deg);
+            animation: rotate 113s linear infinite;">
+    <circle cx="682"
             cy="250"
             r="7.411764705882353"
             fill="hsl(21.323529411764703, 100%, 60%)"
             opacity="0.9">
-      <title>Week 44: 23 commits</title> 
+      <title>Week 43: 23 commits</title> 
     </circle>
   </g>
-<circle cx="450" cy="250" r="239" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.5"/>
+
   <g style="transform-origin:450px 250px;
-            transform: rotate(266.93279858117523deg);
-            animation: rotate 116s linear infinite;">
-    <circle cx="689"
+            transform: rotate(53.115555438703836deg);
+            animation: rotate 114.5s linear infinite;">
+    <circle cx="685.5"
             cy="250"
             r="5.529411764705882"
             fill="hsl(29.558823529411764, 100%, 60%)"
             opacity="0.9">
-      <title>Week 45: 15 commits</title> 
+      <title>Week 44: 15 commits</title> 
     </circle>
   </g>
-
+<circle cx="450" cy="250" r="239" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.5"/>
   <g style="transform-origin:450px 250px;
-            transform: rotate(264.049992929545deg);
-            animation: rotate 117.5s linear infinite;">
-    <circle cx="692.5"
+            transform: rotate(137.86710980381355deg);
+            animation: rotate 116s linear infinite;">
+    <circle cx="689"
             cy="250"
             r="2.4705882352941178"
             fill="hsl(42.94117647058823, 100%, 60%)"
             opacity="0.9">
-      <title>Week 46: 2 commits</title> 
+      <title>Week 45: 2 commits</title> 
     </circle>
   </g>
 
   <g style="transform-origin:450px 250px;
-            transform: rotate(143.90319053660454deg);
+            transform: rotate(133.47247545259464deg);
+            animation: rotate 117.5s linear infinite;">
+    <circle cx="692.5"
+            cy="250"
+            r="1.5"
+            fill="#333333"
+            opacity="0.9">
+      <title>Week 46: 0 commits</title> 
+    </circle>
+  </g>
+
+  <g style="transform-origin:450px 250px;
+            transform: rotate(125.16369143356495deg);
             animation: rotate 119s linear infinite;">
     <circle cx="696"
             cy="250"
@@ -593,7 +593,7 @@ text {
   </g>
 
   <g style="transform-origin:450px 250px;
-            transform: rotate(134.83136456421235deg);
+            transform: rotate(304.3905489983182deg);
             animation: rotate 120.5s linear infinite;">
     <circle cx="699.5"
             cy="250"
@@ -605,7 +605,7 @@ text {
   </g>
 <circle cx="450" cy="250" r="253" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.5"/>
   <g style="transform-origin:450px 250px;
-            transform: rotate(80.61351314390359deg);
+            transform: rotate(133.70695504199267deg);
             animation: rotate 122s linear infinite;">
     <circle cx="703"
             cy="250"
@@ -617,7 +617,7 @@ text {
   </g>
 
   <g style="transform-origin:450px 250px;
-            transform: rotate(49.3830845351481deg);
+            transform: rotate(41.26081190883356deg);
             animation: rotate 123.5s linear infinite;">
     <circle cx="706.5"
             cy="250"
@@ -629,44 +629,44 @@ text {
   </g>
 
   <g style="transform-origin:450px 250px;
-            transform: rotate(66.97021909728109deg);
+            transform: rotate(331.93751395776826deg);
             animation: rotate 125s linear infinite;">
     <circle cx="710"
-            cy="250"
-            r="1.5"
-            fill="#333333"
-            opacity="0.9">
-      <title>Week 51: 0 commits</title> 
-    </circle>
-  </g>
-
-  <g style="transform-origin:450px 250px;
-            transform: rotate(159.6726531786478deg);
-            animation: rotate 126.5s linear infinite;">
-    <circle cx="713.5"
             cy="250"
             r="3.8823529411764706"
             fill="hsl(36.76470588235294, 100%, 60%)"
             opacity="0.9">
-      <title>Week 52: 8 commits</title> 
+      <title>Week 51: 8 commits</title> 
     </circle>
   </g>
-<circle cx="450" cy="250" r="267" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.5"/>
+
   <g style="transform-origin:450px 250px;
-            transform: rotate(322.27443972569074deg);
-            animation: rotate 128s linear infinite;">
-    <circle cx="717"
+            transform: rotate(25.299448476881985deg);
+            animation: rotate 126.5s linear infinite;">
+    <circle cx="713.5"
             cy="250"
             r="6.235294117647059"
             fill="hsl(26.470588235294116, 100%, 60%)"
             opacity="0.9">
-      <title>Week 53: 18 commits</title> 
+      <title>Week 52: 18 commits</title> 
+    </circle>
+  </g>
+<circle cx="450" cy="250" r="267" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.5"/>
+  <g style="transform-origin:450px 250px;
+            transform: rotate(194.2957649895592deg);
+            animation: rotate 128s linear infinite;">
+    <circle cx="717"
+            cy="250"
+            r="1.5"
+            fill="#333333"
+            opacity="0.9">
+      <title>Week 53: 0 commits</title> 
     </circle>
   </g>
 
   <g transform="translate(30, 40)">
     <text class="title" x="0" y="0" font-size="22">Contribution Universe</text>
-    <text x="0" y="25" font-size="14">Total Year Commits: <tspan class="highlight">575</tspan></text>
+    <text x="0" y="25" font-size="14">Total Year Commits: <tspan class="highlight">560</tspan></text>
   </g>
 
   <g transform="translate(30, 420)">
